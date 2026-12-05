@@ -71,7 +71,7 @@ Refer to the source code and requirements file for the exact third-party librari
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/System-Explorer.git
+git clone https://github.com/KomalAzam/System-Explorer.git
 ```
 
 ### Step 2: Navigate to the Project Directory
